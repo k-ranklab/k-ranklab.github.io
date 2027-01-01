@@ -1,5 +1,68 @@
 [
   {
+    "filename": "20270101-harley.html",
+    "slug": "harley",
+    "title": "【2027年01月01日】ハーレー用品 人気ランキング TOP10｜ハーレー シート のおすすめ",
+    "short_title": "ハーレー用品 人気ランキング TOP10｜ハーレー シート のおすすめ",
+    "lead": "楽天市場で買えるハーレーダビッドソン向けのパーツ・用品の中から、「ハーレー シート」でレビュー評価の高い商品を10件集めました。カスタムやメンテナンスの参考にどうぞ。",
+    "category": "ハーレー用品",
+    "keyword": "ハーレー シート",
+    "created_at": "2027-01-01 11:33",
+    "item_count": 10,
+    "thumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/inex-japan/cabinet/other/ot05-kirinuki.jpg?_ex=400x400",
+    "thumbs": [
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/inex-japan/cabinet/other/ot05-kirinuki.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/beetech/cabinet/20180223gazou3/harley-012.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/hatoya/cabinet/rule-kaitei-taio/s20141211003_1.jpg?_ex=400x400"
+    ],
+    "min_price": 809,
+    "max_price": 80850,
+    "avg_rating": 4.35,
+    "top_name": "溶けない 破れにくい バイクカバー 厚手 特大 ハーレー ダビッドソン ツーリン…"
+  },
+  {
+    "filename": "20270101-golf.html",
+    "slug": "golf",
+    "title": "【2027年01月01日】ゴルフ用品 売れ筋ランキング TOP10｜クラブ・ボール・ウェア",
+    "short_title": "ゴルフ用品 売れ筋ランキング TOP10｜クラブ・ボール・ウェア",
+    "lead": "楽天市場のゴルフカテゴリで、いま実際によく売れている商品を上位10件まとめました。クラブ、ボール、シューズ、ウェアまでジャンル横断で並ぶので、「今シーズン何が支持されているか」がひと目で分かります。",
+    "category": "ゴルフ用品",
+    "keyword": "",
+    "created_at": "2027-01-01 11:33",
+    "item_count": 10,
+    "thumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/taylormadegolf/cabinet/shouhin/85/th198s_m.jpg?_ex=400x400",
+    "thumbs": [
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/taylormadegolf/cabinet/shouhin/85/th198s_m.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/taylormadegolf/cabinet/shouhin/85/ky274_m.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/taylormadegolf/cabinet/shouhin/125/th198h_m.jpg?_ex=400x400"
+    ],
+    "min_price": 5640,
+    "max_price": 53625,
+    "avg_rating": 4.49,
+    "top_name": "【期間限定価格1/8まで】 Qi アイアン カーボン / Diamana Blu…"
+  },
+  {
+    "filename": "20270101-sougou.html",
+    "slug": "sougou",
+    "title": "【2027年01月01日】楽天市場 総合ランキング TOP10｜今いちばん売れている商品",
+    "short_title": "楽天市場 総合ランキング TOP10｜今いちばん売れている商品",
+    "lead": "楽天市場でいま実際によく売れている商品を、リアルタイムの総合ランキングから上位10件ピックアップしました。ジャンルを問わず売れているものが並ぶので、「世の中で何が流行っているか」がひと目で分かります。",
+    "category": "総合ランキング",
+    "keyword": "",
+    "created_at": "2027-01-01 11:33",
+    "item_count": 10,
+    "thumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/underarmour/cabinet/thumb_fix/lucky_bag/lucky_bag27_mens.jpg?_ex=400x400",
+    "thumbs": [
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/underarmour/cabinet/thumb_fix/lucky_bag/lucky_bag27_mens.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/44160-1d.jpg?_ex=400x400",
+      "https://thumbnail.image.rakuten.co.jp/@0_mall/kobe-beauty-labo/cabinet/salonia_img/sal019/rakuten_01.jpg?_ex=400x400"
+    ],
+    "min_price": 3450,
+    "max_price": 20000,
+    "avg_rating": 4.55,
+    "top_name": "公式 アンダーアーマー UNDER ARMOUR UA UA LUCKY BAG…"
+  },
+  {
     "filename": "20261231-harley.html",
     "slug": "harley",
     "title": "【2026年12月31日】ハーレー用品 人気ランキング TOP10｜ハーレー シート のおすすめ",
